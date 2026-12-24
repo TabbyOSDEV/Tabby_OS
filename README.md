@@ -2,8 +2,7 @@
 
 dependencies to use TabbyOS :
 
-- python (newest version)
-- a way to run a .py file.
+- microsoft windows
 
 ----------------------------
 
